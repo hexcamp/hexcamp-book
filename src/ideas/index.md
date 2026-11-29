@@ -177,3 +177,7 @@ For example, we could start with yvr.whims.io as an option for VanHex (already i
 # OSM + WikiData examples
 
 * Can we adapt the [OSM-Wikidata Map Framework](https://wiki.openstreetmap.org/wiki/OSM-Wikidata_Map_Framework) to work with data stored in Hex.Camp?
+
+# LLMs + RAG + Web Archives
+
+* YouTube: [Unlocking Web Archives Using Retrieval Augmented Generation](https://www.youtube.com/watch?v=cs3iXyV4kLs)
