@@ -1,4 +1,4 @@
-# Renewing Contour Certifiecates on DNS Servers
+# Renewing Contour Certificates on DNS Servers
 
 The Contour certs used by Knative on the DNS Servers will expire after one year.
 
