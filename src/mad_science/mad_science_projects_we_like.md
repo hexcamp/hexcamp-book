@@ -12,6 +12,7 @@
 * [Spritely](https://spritely.institute/)
 * [Peergos](https://peergos.org/)
 * [CryptPad](https://cryptpad.org/)
+* [EtherCalc](https://ethercalc.net/)
 
 ## P2P
 
@@ -101,3 +102,8 @@
 
 * [Overture Foundation](https://overturemaps.org/)
 * [PMTiles](https://docs.protomaps.com/pmtiles/) ([PMTiles Viewer](https://pmtiles.io/))
+
+## Lists and Directories
+
+* [Privacy Tools](https://privacytools.io/)
+* [Lofi.so](https://lofi.so/)
