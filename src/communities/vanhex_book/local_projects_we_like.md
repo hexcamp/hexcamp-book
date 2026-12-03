@@ -34,3 +34,8 @@
 ## Tech Communities
 
 * DWeb
+
+### Mapping and GIS
+
+* [Firelight](https://firelight.ca/)
+* [Indigenous Mapping Collective](https://www.indigenousmaps.com/)
