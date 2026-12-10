@@ -21,7 +21,7 @@
   - [Privacy Tools](./use_cases/privacy_tools.md)
   - [Fundraising and Mutual Aid](./use_cases/fundraising_and_mutual_aid.md)
   - [Web Search](./use_cases/web_search.md)
-  - [Community Directories](./use_cases/community_directories.md)
+  - [Community Directories And Reviews](./use_cases/community_directories_and_reviews.md)
   - [Discoverability](./use_cases/discoverability.md)
   - [Collaborative Research Tools](./use_cases/collaborative_research_tools.md)
   - [Guerilla Cloud](./use_cases/guerilla_cloud.md)

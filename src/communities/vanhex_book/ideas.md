@@ -22,4 +22,9 @@
 * health care
 * charity / NPO fundraising
 * political hotspots
-  * indigenous
+* indigenous
+
+## RSS Feeds
+
+* [COPE News](https://www.votecope.ca/news) ([RSS](https://www.votecope.ca/news?format=rss))
+* [HAVAN Podcast](https://havan.ca/measuretwicecutonce/)

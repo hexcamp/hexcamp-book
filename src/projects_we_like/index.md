@@ -42,7 +42,7 @@
 
 ## Fundraising and Mutual Aid
 
-* Ecosyste.ms
+* [Ecosyste.ms](https://ecosyste.ms/)
 * Open Collective
 
 ## Advocacy
@@ -54,3 +54,7 @@
 
 * [Julia Evans - Wizard Zines](https://wizardzines.com/)
 * [Lin Clark - Code Cartoons](https://www.code-cartoons.com/)
+
+# Local Directories and Recommendations
+
+* [Berkeley Parents Network](https://www.berkeleyparentsnetwork.org/)

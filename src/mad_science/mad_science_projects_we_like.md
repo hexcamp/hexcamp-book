@@ -107,3 +107,7 @@
 
 * [Privacy Tools](https://privacytools.io/)
 * [Lofi.so](https://lofi.so/)
+
+## Filesystems and Replication
+
+* [Thundersnap](https://github.com/tailscale/thundersnap/)

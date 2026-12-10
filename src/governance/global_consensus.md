@@ -35,7 +35,7 @@ Since the Hex.Camp registry covers the entire world, it will eventually need pol
 
 ## Boundaries
 
-We will tend to follow patterns of human interconnection when decided what communities get which hexagons. Many metropolitan areas are situated across national boundaries. For these interconnected places, it would make sense to have a single community defined instead of multiple communities split by national boundaries. For example, Basel is Switzerland, but spreads out over the borders into France and also Germany.
+We will tend to follow patterns of human interconnection when decided what communities get which hexagons. Many metropolitan areas are situated across national boundaries. For these interconnected places, it would make sense to have a single community defined instead of multiple communities split by national boundaries. For example, Basel is Switzerland, but spreads out over the borders into France and also Germany. Another example is [Minneapolis–Saint Paul](https://en.wikipedia.org/wiki/Minneapolis%E2%80%93Saint_Paul) which is in Minnesota and Wisconsin.
 
 For some smaller countries, it might make sense to model the entire country as a single community. For larger countries, we will try to avoid modelling a hierarchy of federal, province/state and county level communities. We'd prefer a flatter representation of communities based on human population and geography.
 
