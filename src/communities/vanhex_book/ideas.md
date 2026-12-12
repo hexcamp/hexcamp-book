@@ -2,7 +2,14 @@
 
 ## Things to Archive
 
-* [Vintage Air Photos](https://vintageairphotos.com/)
+* [Vintage Air Photos](https://vintageairphotos.com/) - individual pages
+
+## News-based
+
+### Sole Food Farms
+
+* [Sole Food Farms](https://www.solefoodfarms.com/)
+* [Vancity Lookout: Sole Food is keeping urban farming alive in Olympic Village](https://www.vancitylookout.com/p/sole-food-is-keeping-urban-farming-alive-in-olympic-village)
 
 ## Things to put on Vancouver map
 
