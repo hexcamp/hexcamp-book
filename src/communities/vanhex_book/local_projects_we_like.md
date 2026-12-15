@@ -33,9 +33,11 @@
 
 ## Tech Communities
 
-* DWeb
+* [DWeb](https://dwebyvr.org/)
+* [Folk Tech](https://folktechnology.org/)
 
 ### Mapping and GIS
 
 * [Firelight](https://firelight.ca/)
 * [Indigenous Mapping Collective](https://www.indigenousmaps.com/)
+
