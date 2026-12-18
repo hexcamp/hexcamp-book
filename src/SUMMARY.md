@@ -42,6 +42,7 @@
   - [Local Projects We Like](./communities/vanhex_book/local_projects_we_like.md)
   - [VanHex Ideas](./communities/vanhex_book/ideas.md)
   - [Search Experiment](./communities/vanhex_book/search_experiment.md)
+  - [Local Journalism](./communities/vanhex_book/local_journalism.md)
 
 ---
 
