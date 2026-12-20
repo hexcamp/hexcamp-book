@@ -3,6 +3,11 @@
 * Wikipedia
 * Open Street Map
 * Internet Archive
+* Local Encyclopedias
+  * [Canadian Encyclopedia](https://thecanadianencyclopedia.ca/en)
+  * [Mississippi Encyclopedia](https://mississippiencyclopedia.org/)
+  * [Encyclopedia of Alabama](https://encyclopediaofalabama.org/)
+  * [New Georgia Encyclopedia](https://www.georgiaencyclopedia.org/)
 
 ## Local Communities
 
